@@ -1,0 +1,11 @@
+2026-02-26 16:04:49 │ INFO     │ trading_bot │ setup_logging:68 │ Logging initialized. Log file: logs\trading_bot_20260226_160449.log
+2026-02-26 16:04:49 │ INFO     │ trading_bot │ __init__:62 │ BinanceClient initialized (base_url=https://testnet.binancefuture.com)
+2026-02-26 16:04:49 │ DEBUG    │ trading_bot │ _request:119 │ API Request: GET /fapi/v1/ping
+2026-02-26 16:04:49 │ DEBUG    │ trading_bot │ _request:120 │ Parameters: {}
+2026-02-26 16:04:50 │ DEBUG    │ trading_bot │ _request:125 │ API Response: HTTP 200
+2026-02-26 16:04:50 │ DEBUG    │ trading_bot │ _request:126 │ Response Body: {}
+2026-02-26 16:04:50 │ INFO     │ trading_bot │ ping:157 │ API ping successful — connection is alive.
+2026-02-26 16:04:50 │ DEBUG    │ trading_bot │ _request:119 │ API Request: GET /fapi/v1/time
+2026-02-26 16:04:50 │ DEBUG    │ trading_bot │ _request:120 │ Parameters: {}
+2026-02-26 16:04:51 │ DEBUG    │ trading_bot │ _request:125 │ API Response: HTTP 200
+2026-02-26 16:04:51 │ DEBUG    │ trading_bot │ _request:126 │ Response Body: {"serverTime":1772102092948}

@@ -1,0 +1,22 @@
+2026-02-26 16:05:06 │ INFO     │ trading_bot │ setup_logging:68 │ Logging initialized. Log file: logs\trading_bot_20260226_160506.log
+2026-02-26 16:05:06 │ INFO     │ trading_bot │ __init__:62 │ BinanceClient initialized (base_url=https://testnet.binancefuture.com)
+2026-02-26 16:05:06 │ DEBUG    │ trading_bot │ _request:119 │ API Request: GET /fapi/v1/ping
+2026-02-26 16:05:06 │ DEBUG    │ trading_bot │ _request:120 │ Parameters: {}
+2026-02-26 16:05:07 │ DEBUG    │ trading_bot │ _request:125 │ API Response: HTTP 200
+2026-02-26 16:05:07 │ DEBUG    │ trading_bot │ _request:126 │ Response Body: {}
+2026-02-26 16:05:07 │ INFO     │ trading_bot │ ping:157 │ API ping successful — connection is alive.
+2026-02-26 16:05:07 │ INFO     │ trading_bot │ place_order:144 │ Validating order parameters...
+2026-02-26 16:05:07 │ DEBUG    │ trading_bot │ validate_symbol:56 │ Symbol validated: BTCUSDT
+2026-02-26 16:05:07 │ DEBUG    │ trading_bot │ validate_side:80 │ Side validated: BUY
+2026-02-26 16:05:07 │ DEBUG    │ trading_bot │ validate_order_type:104 │ Order type validated: MARKET
+2026-02-26 16:05:07 │ DEBUG    │ trading_bot │ validate_quantity:129 │ Quantity validated: 0.001
+2026-02-26 16:05:07 │ INFO     │ trading_bot │ validate_order_params:267 │ All parameters validated successfully: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None}
+2026-02-26 16:05:07 │ INFO     │ trading_bot │ place_order:159 │ Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None}
+2026-02-26 16:05:07 │ INFO     │ trading_bot │ place_order:162 │ Sending order to Binance API...
+2026-02-26 16:05:07 │ INFO     │ trading_bot │ place_order:243 │ Placing MARKET BUY order: 0.001 BTCUSDT @ MARKET
+2026-02-26 16:05:07 │ DEBUG    │ trading_bot │ _generate_signature:81 │ Signature generated for query: symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1772102107367&recvW...
+2026-02-26 16:05:07 │ DEBUG    │ trading_bot │ _request:119 │ API Request: POST /fapi/v1/order
+2026-02-26 16:05:07 │ DEBUG    │ trading_bot │ _request:120 │ Parameters: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1772102107367, 'recvWindow': 5000}
+2026-02-26 16:05:07 │ DEBUG    │ trading_bot │ _request:125 │ API Response: HTTP 400
+2026-02-26 16:05:07 │ DEBUG    │ trading_bot │ _request:126 │ Response Body: {"code":-4164,"msg":"Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-02-26 16:05:07 │ ERROR    │ trading_bot │ place_order:193 │ Binance API error: Binance API Error [-4164]: Order's notional must be no smaller than 100 (unless you choose reduce only). (HTTP 400)

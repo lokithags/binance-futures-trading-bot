@@ -14,7 +14,9 @@ import requests
 
 logger = logging.getLogger("trading_bot")
 
-# Binance Futures Testnet base URL
+# Binance Futures Testnet / Demo Trading base URL
+# The new Demo Trading endpoint is: https://testnet.binancefuture.com
+# Alternative endpoint: https://demo-fapi.binance.com (used by Binance Demo Trading)
 TESTNET_BASE_URL = "https://testnet.binancefuture.com"
 
 

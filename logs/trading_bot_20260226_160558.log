@@ -1,0 +1,25 @@
+2026-02-26 16:05:58 │ INFO     │ trading_bot │ setup_logging:68 │ Logging initialized. Log file: logs\trading_bot_20260226_160558.log
+2026-02-26 16:05:58 │ INFO     │ trading_bot │ __init__:62 │ BinanceClient initialized (base_url=https://testnet.binancefuture.com)
+2026-02-26 16:05:58 │ DEBUG    │ trading_bot │ _request:119 │ API Request: GET /fapi/v1/ping
+2026-02-26 16:05:58 │ DEBUG    │ trading_bot │ _request:120 │ Parameters: {}
+2026-02-26 16:05:59 │ DEBUG    │ trading_bot │ _request:125 │ API Response: HTTP 200
+2026-02-26 16:05:59 │ DEBUG    │ trading_bot │ _request:126 │ Response Body: {}
+2026-02-26 16:05:59 │ INFO     │ trading_bot │ ping:157 │ API ping successful — connection is alive.
+2026-02-26 16:05:59 │ INFO     │ trading_bot │ place_order:144 │ Validating order parameters...
+2026-02-26 16:05:59 │ DEBUG    │ trading_bot │ validate_symbol:56 │ Symbol validated: ETHUSDT
+2026-02-26 16:05:59 │ DEBUG    │ trading_bot │ validate_side:80 │ Side validated: SELL
+2026-02-26 16:05:59 │ DEBUG    │ trading_bot │ validate_order_type:104 │ Order type validated: LIMIT
+2026-02-26 16:05:59 │ DEBUG    │ trading_bot │ validate_quantity:129 │ Quantity validated: 0.1
+2026-02-26 16:05:59 │ DEBUG    │ trading_bot │ validate_price:162 │ Price validated: 3500.0
+2026-02-26 16:05:59 │ DEBUG    │ trading_bot │ validate_time_in_force:223 │ Time-in-force validated: GTC
+2026-02-26 16:05:59 │ INFO     │ trading_bot │ validate_order_params:267 │ All parameters validated successfully: {'symbol': 'ETHUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.1, 'price': 3500.0, 'stop_price': None, 'time_in_force': 'GTC'}
+2026-02-26 16:05:59 │ INFO     │ trading_bot │ place_order:159 │ Order request: {'symbol': 'ETHUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.1, 'price': 3500.0, 'stop_price': None, 'time_in_force': 'GTC'}
+2026-02-26 16:05:59 │ INFO     │ trading_bot │ place_order:162 │ Sending order to Binance API...
+2026-02-26 16:05:59 │ INFO     │ trading_bot │ place_order:243 │ Placing LIMIT SELL order: 0.1 ETHUSDT @ 3500.0
+2026-02-26 16:05:59 │ DEBUG    │ trading_bot │ _generate_signature:81 │ Signature generated for query: symbol=ETHUSDT&side=SELL&type=LIMIT&quantity=0.1&price=3500.0&timeInForce=GTC&ti...
+2026-02-26 16:05:59 │ DEBUG    │ trading_bot │ _request:119 │ API Request: POST /fapi/v1/order
+2026-02-26 16:05:59 │ DEBUG    │ trading_bot │ _request:120 │ Parameters: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.1, 'price': 3500.0, 'timeInForce': 'GTC', 'timestamp': 1772102159661, 'recvWindow': 5000}
+2026-02-26 16:05:59 │ DEBUG    │ trading_bot │ _request:125 │ API Response: HTTP 200
+2026-02-26 16:05:59 │ DEBUG    │ trading_bot │ _request:126 │ Response Body: {"orderId":8431007233,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"cZyKOeumP89u0kpM2vbbP4","price":"3500.00","avgPrice":"0.00","origQty":"0.100","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTi
+2026-02-26 16:05:59 │ INFO     │ trading_bot │ place_order:250 │ Order placed successfully! OrderId=8431007233 Status=NEW
+2026-02-26 16:05:59 │ INFO     │ trading_bot │ place_order:181 │ Order response: {'orderId': 8431007233, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'cZyKOeumP89u0kpM2vbbP4', 'price': '3500.00', 'avgPrice': '0.00', 'origQty': '0.100', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1772102161934}
