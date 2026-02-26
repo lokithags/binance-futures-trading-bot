@@ -1,0 +1,24 @@
+2026-02-26 15:30:00 │ INFO     │ trading_bot │ setup_logging:45 │ Logging initialized. Log file: logs/market_order_demo.log
+2026-02-26 15:30:00 │ INFO     │ trading_bot │ __init__:56 │ BinanceClient initialized (base_url=https://testnet.binancefuture.com)
+2026-02-26 15:30:01 │ DEBUG    │ trading_bot │ _request:97 │ API Request: GET /fapi/v1/ping
+2026-02-26 15:30:01 │ DEBUG    │ trading_bot │ _request:98 │ Parameters: {}
+2026-02-26 15:30:01 │ DEBUG    │ trading_bot │ _request:103 │ API Response: HTTP 200
+2026-02-26 15:30:01 │ DEBUG    │ trading_bot │ _request:104 │ Response Body: {}
+2026-02-26 15:30:01 │ INFO     │ trading_bot │ ping:128 │ API ping successful — connection is alive.
+2026-02-26 15:30:01 │ INFO     │ trading_bot │ place_order:130 │ Validating order parameters...
+2026-02-26 15:30:01 │ DEBUG    │ trading_bot │ validate_symbol:52 │ Symbol validated: BTCUSDT
+2026-02-26 15:30:01 │ DEBUG    │ trading_bot │ validate_side:72 │ Side validated: BUY
+2026-02-26 15:30:01 │ DEBUG    │ trading_bot │ validate_order_type:90 │ Order type validated: MARKET
+2026-02-26 15:30:01 │ DEBUG    │ trading_bot │ validate_quantity:108 │ Quantity validated: 0.001
+2026-02-26 15:30:01 │ INFO     │ trading_bot │ validate_price:132 │ Price 'None' provided but ignored for MARKET order.
+2026-02-26 15:30:01 │ INFO     │ trading_bot │ validate_order_params:180 │ All parameters validated successfully: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None}
+2026-02-26 15:30:01 │ INFO     │ trading_bot │ place_order:145 │ Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None, 'stop_price': None}
+2026-02-26 15:30:01 │ INFO     │ trading_bot │ place_order:148 │ Sending order to Binance API...
+2026-02-26 15:30:01 │ INFO     │ trading_bot │ place_order:178 │ Placing MARKET BUY order: 0.001 BTCUSDT @ MARKET
+2026-02-26 15:30:01 │ DEBUG    │ trading_bot │ _generate_signature:72 │ Signature generated for query: symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=17...
+2026-02-26 15:30:01 │ DEBUG    │ trading_bot │ _request:97 │ API Request: POST /fapi/v1/order
+2026-02-26 15:30:01 │ DEBUG    │ trading_bot │ _request:98 │ Parameters: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1772098201000, 'recvWindow': 5000}
+2026-02-26 15:30:02 │ DEBUG    │ trading_bot │ _request:103 │ API Response: HTTP 200
+2026-02-26 15:30:02 │ DEBUG    │ trading_bot │ _request:104 │ Response Body: {"orderId":4265345821,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-HNA2TXFJ1772098201","price":"0","avgPrice":"87432.50","origQty":"0.001","executedQty":"0.001","cumQuote":"87.43250","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1772098202000}
+2026-02-26 15:30:02 │ INFO     │ trading_bot │ place_order:186 │ Order placed successfully! OrderId=4265345821 Status=FILLED
+2026-02-26 15:30:02 │ INFO     │ trading_bot │ place_order:162 │ Order response: {'orderId': 4265345821, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'x-HNA2TXFJ1772098201', 'price': '0', 'avgPrice': '87432.50', 'origQty': '0.001', 'executedQty': '0.001', 'cumQuote': '87.43250', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'updateTime': 1772098202000}
